@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Bionutritionals - Amino Formula for Strength & Independence</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #2180808D;
+            --accent: #32B8C6;
+            --text-dark: #1F2121;
+            --text-light: #6B7C7C;
+            --bg-light: #FCFCF9;
+            --bg-white: #FFFFFF;
+            --success: #22C55E;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            line-height: 1.65;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background-color: var(--bg-white);
+            border-bottom: 2px solid #E5E5E5;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        nav a {
+            margin-left: 30px;
+            text-decoration: none;
+            color: var(--text-dark);
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #FCFCF9 0%, #F5F5F5 100%);
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 44px;
+            margin-bottom: 30px;
+            color: var(--text-dark);
+            line-height: 1.3;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: var(--text-light);
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        .hero .highlight {
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 20px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--primary);
+            color: white;
+            padding: 16px 45px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s;
+            margin: 10px;
+            box-shadow: 0 4px 15px rgba(33, 128, 141, 0.2);
+        }
+
+        .cta-button:hover {
+            background-color: #1a6b7a;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(33, 128, 141, 0.3);
+        }
+
+        .cta-button.secondary {
+            background-color: white;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+            box-shadow: none;
+        }
+
+        .cta-button.secondary:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .section {
+            padding: 80px 0;
+            border-bottom: 1px solid #E5E5E5;
+        }
+
+        .section h2 {
+            font-size: 38px;
+            margin-bottom: 40px;
+            color: var(--text-dark);
+            font-weight: 700;
+        }
+
+        .section h3 {
+            font-size: 26px;
+            margin-bottom: 30px;
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        .section h4 {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .section p {
+            font-size: 16px;
+            line-height: 1.75;
+            color: var(--text-light);
+            margin-bottom: 20px;
+        }
+
+        .problem-list {
+            list-style: none;
+            margin: 30px 0;
+        }
+
+        .problem-list li {
+            padding: 15px 0 15px 35px;
+            position: relative;
+            font-size: 16px;
+            color: var(--text-dark);
+            line-height: 1.7;
+        }
+
+        .problem-list li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin: 40px 0;
+        }
+
+        .benefit-card {
+            background-color: var(--bg-white);
+            padding: 35px;
+            border-radius: 10px;
+            border-left: 5px solid var(--primary);
+            transition: all 0.3s;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .benefit-card:hover {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transform: translateY(-5px);
+        }
+
+        .benefit-card h4 {
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        .benefit-card p {
+            color: var(--text-light);
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .comparison {
+            background-color: var(--bg-white);
+            padding: 40px;
+            border-radius: 10px;
+            margin: 40px 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .comparison-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin: 30px 0;
+            padding: 30px 0;
+            border-bottom: 1px solid #E5E5E5;
+        }
+
+        .comparison-row:last-child {
+            border-bottom: none;
+        }
+
+        .comparison-item strong {
+            color: var(--text-dark);
+            display: block;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .comparison-value {
+            color: var(--text-light);
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .testimonial {
+            background-color: var(--bg-white);
+            padding: 35px;
+            border-radius: 10px;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+            border-left: 4px solid var(--accent);
+        }
+
+        .testimonial p {
+            font-size: 15px;
+            line-height: 1.8;
+            color: var(--text-dark);
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--primary);
+            font-size: 14px;
+        }
+
+        .ingredient-list {
+            background-color: var(--bg-white);
+            padding: 35px;
+            border-radius: 10px;
+            margin: 30px 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .ingredient {
+            padding: 15px 0;
+            border-bottom: 1px solid #E5E5E5;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .ingredient:last-child {
+            border-bottom: none;
+        }
+
+        .ingredient-name {
+            font-weight: 600;
+            color: var(--text-dark);
+            font-size: 15px;
+        }
+
+        .ingredient-amount {
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        .ingredient-desc {
+            font-size: 14px;
+            color: var(--text-light);
+            margin-top: 8px;
+            line-height: 1.6;
+        }
+
+        .checklist {
+            background-color: rgba(33, 128, 141, 0.08);
+            padding: 35px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+
+        .checklist ul {
+            list-style: none;
+        }
+
+        .checklist li {
+            padding: 12px 0 12px 35px;
+            position: relative;
+            color: var(--text-dark);
+            font-size: 15px;
+        }
+
+        .checklist li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--success);
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .science-box {
+            background-color: var(--bg-white);
+            padding: 35px;
+            border-radius: 10px;
+            margin: 30px 0;
+            border-left: 5px solid var(--accent);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .science-box h4 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .science-box p {
+            color: var(--text-light);
+            font-size: 15px;
+            line-height: 1.75;
+            margin-bottom: 15px;
+        }
+
+        .faq-item {
+            background-color: var(--bg-white);
+            margin: 20px 0;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #E5E5E5;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+
+        .faq-question {
+            padding: 22px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--text-dark);
+            background-color: rgba(33, 128, 141, 0.04);
+            font-size: 15px;
+        }
+
+        .faq-question:hover {
+            background-color: rgba(33, 128, 141, 0.1);
+        }
+
+        .faq-answer {
+            display: none;
+            padding: 22px;
+            color: var(--text-light);
+            line-height: 1.8;
+            font-size: 15px;
+            background-color: white;
+        }
+
+        .faq-answer.active {
+            display: block;
+        }
+
+        .toggle-icon {
+            font-size: 22px;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .guarantee {
+            background: linear-gradient(135deg, rgba(33, 128, 141, 0.1) 0%, rgba(50, 184, 198, 0.05) 100%);
+            padding: 50px 40px;
+            border-radius: 10px;
+            margin: 40px 0;
+            border-left: 5px solid var(--primary);
+        }
+
+        .guarantee h3 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        .guarantee p {
+            color: var(--text-dark);
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .timeline-box {
+            background-color: var(--bg-white);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .timeline-item {
+            margin-bottom: 30px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid #E5E5E5;
+        }
+
+        .timeline-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .timeline-item h4 {
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .timeline-item p {
+            color: var(--text-light);
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .story-box {
+            background-color: rgba(33, 128, 141, 0.05);
+            padding: 40px;
+            border-radius: 10px;
+            margin: 40px 0;
+            border-left: 5px solid var(--primary);
+        }
+
+        .story-box p {
+            font-size: 16px;
+            line-height: 1.75;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background-color: var(--text-dark);
+            color: white;
+            padding: 60px 0 30px;
+            margin-top: 80px;
+        }
+
+        footer .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+
+        footer h4 {
+            margin-bottom: 20px;
+            color: var(--accent);
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        footer p {
+            margin: 12px 0;
+            color: #CCCCCC;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        footer a {
+            color: #CCCCCC;
+            text-decoration: none;
+            font-size: 14px;
+            margin: 10px 0;
+            display: block;
+            transition: color 0.3s;
+        }
+
+        footer a:hover {
+            color: var(--accent);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #444;
+            padding-top: 30px;
+            text-align: center;
+            font-size: 13px;
+            color: #999;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .social-icons a {
+            display: inline-flex;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.15);
+            border-radius: 50%;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            transition: all 0.3s;
+        }
+
+        .social-icons a:hover {
+            background-color: var(--accent);
+            transform: scale(1.1);
+        }
+
+        @media (max-width: 768px) {
+            .benefits-grid, .testimonials-grid, footer .container {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .section h2 {
+                font-size: 28px;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .comparison-row {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="container">
+        <div class="logo">Advanced Bionutritionals</div>
+        <nav>
+            <a href="#why">Why This Matters</a>
+            <a href="#benefits">Benefits</a>
+            <a href="#formula">Science</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <h1>The Truth About Your Muscle Loss. And How to Reverse It.</h1>
+        <p>After 60, your body loses muscle fast.</p>
+        <p>It happens to almost everyone.</p>
+        <p>Your arms get weak. Stairs get harder. You need help reaching things. And by afternoon, you're exhausted.</p>
+        <p>But here's what most people don't know: <span class="highlight">This is not normal aging. It's a specific problem with a real solution.</span></p>
+        <div style="margin top: 40px;">
+            <button class="cta-button" onclick="scrollToSection('benefits')">See How It Works</button>
+            <button class="cta-button secondary" onclick="scrollToSection('formula')">Read the Science</button>
+        </div>
+    </div>
+</section>
+
+<!-- The Crisis Section -->
+<section class="section" id="why">
+    <div class="container">
+        <h2>The Muscle Loss Crisis</h2>
+        
+        <p style="font-size: 18px; font-weight: 500; color: var(--text-dark); margin bottom: 30px;">
+            Your body’s muscle patterns naturally change with age, and this change becomes more noticeable after 60.
+        </p>
+
+        <div class="story-box">
+            <p><strong>By age 60, the average person has already lost 30% of their muscle.</strong> This is not about vanity. This is about survival.</p>
+            <p>Weak muscles mean you fall easier. Weak muscles mean you get injured faster. Weak muscles mean you lose independence.</p>
+            <p>Muscle mass drops about 3% every year after 60. Strength and movement speed fall even faster up to 5% per year.</p>
+        </div>
+
+        <h3>Why Your Body Loses Muscle</h3>
+        <ul class="problem list">
+            <li>Your body doesn't use protein from food as well as it used to</li>
+            <li>Your muscles break down faster than your body can rebuild them</li>
+            <li>Regular meals and workouts become less effective at building muscle</li>
+            <li>Your body develops something called "anabolic resistance" it resists the signals that build muscle</li>
+            <li>One amino acid leucine is the key to turning this around, but you're likely not getting enough</li>
+        </ul>
+
+        <p style="margin-top: 40px; font-size: 16px; line-height: 1.8;">
+            Scientists call this sarcopenia. It's real. It's measurable. And unlike what you might think, it can be slowed down or even reversed.
+        </p>
+    </div>
+</section>
+
+<!-- The Real Problem Section -->
+<section class="section">
+    <div class="container">
+        <h2>The Real Problem: Your Body's Anabolic Resistance</h2>
+        
+        <p>When you were younger, eating chicken or exercising would automatically trigger your muscles to grow. Your body was sensitive to these signals.</p>
+
+        <p>But as you age, your muscles become less responsive. Scientists call this "anabolic resistance." Even when you eat protein or exercise, your muscles don't respond the way they should.</p>
+
+        <div class="science-box">
+            <h4>Here's What Research Shows</h4>
+            <p>Studies from the University of Texas and multiple research centers worldwide have found that older adults need a different approach than younger people. The answer is not more food—it's the right amino acids in the right ratio.</p>
+            <p>Recent research shows that when older adults received leucine-enriched essential amino acids, their muscles woke up again. Muscle protein synthesis the process of building muscle increased significantly. But regular protein shakes alone couldn't do this.</p>
+        </div>
+
+        <p style="margin top: 30px;">The key discovery: Your aging muscles have a specific need. They need a concentrated dose of essential amino acids, especially one called leucine. When you give your muscles this, something remarkable happens. They start responding again. They start building again.</p>
+    </div>
+</section>
+
+<!-- Solution Section -->
+<section class="section">
+    <div class="container">
+        <h2>A Solution Your Body Actually Recognizes</h2>
+        <h3>Why Amino Acids Work When Other Things Fail</h3>
+        
+        <div class="comparison">
+            <div class="comparison-row">
+                <div>
+                    <strong style="font-size: 16px;">Regular Protein (Chicken, Shakes, Etc.)</strong>
+                    <p class="comparison-value" style="margin-top: 10px;">Your body takes 2-4 hours to break down whole protein. You absorb roughly 70% of it. The rest is wasted. By the time it's available, part of the muscle building window is already closed.</p>
+                </div>
+                <div>
+                    <strong style="font-size: 16px;">Pre-Digested Amino Acids</strong>
+                    <p class="comparison-value" style="margin-top: 10px;">Already broken down. Ready to work in 15 minutes. Your body uses 99% of it. Every molecule gets put to work building muscle. Nothing is wasted.</p>
+                </div>
+            </div>
+        </div>
+
+        <p style="font-size: 18px; color: var(--text-dark); text-align: center; margin: 40px 0; font weight: 500;">
+            This isn't a protein powder. This is direct fuel for muscle recovery and growth.
+        </p>
+
+        <h3 style="margin-top: 50px;">The Most Important Amino Acid: Leucine</h3>
+        <p>Among all amino acids, leucine is the trigger. It's like the key that unlocks muscle building in your aging body.</p>
+
+        <div class="science-box">
+            <h4>What Science Discovered</h4>
+            <p>In 2006, researchers at the University of Texas tested something simple: they gave older adults a drink containing leucine enriched essential amino acids. What they found surprised them.</p>
+            <p>The older adults' muscles responded the same way young people's muscles do. Muscle protein synthesis shot up. Leucine was the difference maker.</p>
+            <p>Years of follow up research confirmed it. When older people get 2,000mg of leucine plus the other essential amino acids, their muscles wake up. They start building muscle again. They get stronger.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Benefits Section -->
+<section class="section" id="benefits">
+    <div class="container">
+        <h2>What Happens When Your Body Gets What It Needs</h2>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <h4>Your Muscles Actually Respond Again</h4>
+                <p>Leucine acts like a signal flare for your muscles. When it arrives, muscle protein synthesis turns on. Your muscles start building themselves up again.</p>
+            </div>
+            <div class="benefit-card">
+                <h4>Recovery Gets Faster</h4>
+                <p>Whether you exercise or just live your life, your muscles recover quicker. Soreness goes down. You feel ready to move the next day.</p>
+            </div>
+            <div class="benefit-card">
+                <h4>You Feel Stronger Sooner</h4>
+                <p>Grip strength improves. Walking gets easier. Stairs become less of a challenge. You notice it in everyday tasks.</p>
+            </div>
+            <div class="benefit-card">
+                <h4>Your Energy Comes Back</h4>
+                <p>Strong muscles run your whole body. When your muscles are stronger, everything works better. You feel more capable. Less tired.</p>
+            </div>
+            <div class="benefit-card">
+                <h4>You Stay Independent</h4>
+                <p>This is the big one. Strong muscles mean you can live the way you want. You pick up your grandkids. You open your own jars. You take care of yourself.</p>
+            </div>
+            <div class="benefit-card">
+                <h4>Sleep and Mood Improve</h4>
+                <p>Some amino acids help regulate sleep and mood. Better sleep means better muscle recovery. Better mood means better motivation.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Deep Science Section -->
+<section class="section" id="formula">
+    <div class="container">
+        <h2>The Science Behind Every Ingredient</h2>
+        
+        <h3>8 Essential Amino Acids. Each One Does Something Specific.</h3>
+        <p>Your body cannot make these amino acids. It gets them only from food or supplements. Here's what each one does:</p>
+
+        <div class="ingredient-list">
+            <div class="ingredient">
+                <div>
+                    <span class="ingredient-name">Leucine (2,000 mg)</span>
+                    <p class="ingredient-desc">The master signal. It activates mTOR, the main switch that tells your muscles to build themselves. Without enough leucine, your muscles stay asleep. With it, they wake up.</p>
+                </div>
+                <span class="ingredient amount">2,000 mg</span>
+            </div>
+            <div class="ingredient">
+                <div>
+                    <span class="ingredient-name">Isoleucine</span>
+                    <p class="ingredient-desc">Works with leucine. Helps your muscles actually use the fuel. Also supports steady blood sugar so your energy lasts all day.</p>
+                </div>
+                <span class="ingredient-amount">1,000 mg</span>
+            </div>
+            <div class="ingredient">
+                <div>
+                    <span class="ingredient-name">Valine</span>
+                    <p class="ingredient-desc">Part of the three branched-chain amino acids. Supports energy during activity and helps muscle recovery happen faster.</p>
+                </div>
+                <span class="ingredient-amount">1,000 mg</span>
+            </div>
+            <div class="ingredient">
+                <div>
+                    <span class="ingredient-name">Lysine</span>
+                    <p class="ingredient-desc">Helps your body absorb calcium. Builds connective tissue, bones, and cartilage. Essential for staying strong in every way.</p>
+                </div>
+                <span class="ingredient-amount">1,000 mg</span>
+            </div>
+            <div class="ingredient">
+                <div>
+                    <span class="ingredient-name">Threonine</span>
+                    <p class="ingredient-desc">A building block for collagen. Collagen is what keeps your skin looking good and your joints feeling good. Supports your whole structural system.</p>
+                </div>
+                <span class="ingredient-amount">1,000 mg</span>
+            </div>
+            <div class="ingredient">
+                <div>
+                    <span class="ingredient-name">Methionine</span>
+                    <p class="ingredient-desc">Supports your body's natural cleaning process. Helps with hair and skin quality. Works with other nutrients to keep your system running clean.</p>
+                </div>
+                <span class="ingredient-amount">500 mg</span>
+            </div>
+            <div class="ingredient">
+                <div>
+                    <span class="ingredient-name">Tryptophan</span>
+                    <p class="ingredient-desc">The sleep and mood amino acid. Your body uses it to make serotonin (mood) and melatonin (sleep). Better sleep means better recovery. Better mood means better motivation.</p>
+                </div>
+                <span class="ingredient-amount">500 mg</span>
+            </div>
+            <div class="ingredient">
+                <div>
+                    <span class="ingredient-name">Phenylalanine</span>
+                    <p class="ingredient-desc">Works in your brain and nervous system. Supports focus, alertness, and mental clarity. Helps your whole system communicate properly.</p>
+                </div>
+                <span class="ingredient amount">500 mg</span>
+            </div>
+        </div>
+
+        <h3 style="margin-top: 50px;">What's NOT in It (And Why That Matters)</h3>
+        <div class="checklist">
+            <ul>
+                <li>No fake sweeteners (just real taste)</li>
+                <li>No dairy (easy on your stomach)</li>
+                <li>No soy (no allergens)</li>
+                <li>No gluten (safe for everyone)</li>
+                <li>No GMOs (pure and clean)</li>
+                <li>Fully vegan (works for everyone)</li>
+                <li>Mixes into any drink in seconds</li>
+            </ul>
+        </div>
+
+        <h3 style="margin-top: 50px;">What Multiple Research Centers Found</h3>
+        
+        <div class="science-box">
+            <h4>On Muscle Protein Synthesis</h4>
+            <p>Research from Frontiers in Nutrition (2025) shows that leucine-enriched essential amino acids trigger muscle protein synthesis more effectively in older adults than any other nutrient. When researchers compared 10 grams of amino acids with 40 grams of regular protein, the amino acids won by a landslide.</p>
+        </div>
+
+        <div class="science-box">
+            <h4>On Grip Strength and Movement</h4>
+            <p>A 2022 study published in Frontiers in Cell and Developmental Biology found that leucine-enriched amino acid supplementation improved grip strength (a key measure of aging) and gait speed (how fast you walk) in older adults significantly more than regular exercise alone.</p>
+        </div>
+
+        <div class="science-box">
+            <h4>On Long-Term Muscle Preservation</h4>
+            <p>Research from the journal Aging (2020) tracked people for 12 weeks of supplementation plus 12 weeks after stopping. The people who supplemented with amino acids gained muscle and strength. Even better, the effects lasted for weeks after they stopped taking it.</p>
+        </div>
+
+        <div class="science-box">
+            <h4>On Sleep and Recovery</h4>
+            <p>Tryptophan research from the Sleep Foundation shows that this amino acid helps your body make serotonin and melatonin naturally. Better sleep means your muscles recover better. Better recovery means you feel better the next day.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section">
+    <div class="container">
+        <h2>What Real People Are Experiencing</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial">
+                <p>"I'm 76 and I notice a big difference. My strength is up. My energy is up. I really see a BIG difference!"</p>
+                <div class="testimonial-author">— M.G., Age 76</div>
+            </div>
+            <div class="testimonial">
+                <p>"My bone strength score went up 11% in one year. I was told I had weak bones, but now my score is normal. This changed everything."</p>
+                <div class="testimonial-author">— J.S., Age 79</div>
+            </div>
+            <div class="testimonial">
+                <p>"I've used this for 10 years. I'm 76 and I think of it like insurance for my muscles. I get exactly what my body needs to stay strong."</p>
+                <div class="testimonial-author">— M.G., Age 76</div>
+            </div>
+            <div class="testimonial">
+                <p>"After a month, I noticed I kept my muscle even though I work out less. My wife uses it now too."</p>
+                <div class="testimonial-author">— Trusted Customer</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Timeline Section -->
+<section class="section">
+    <div class="container">
+        <h2>What to Expect in Your First Month</h2>
+        
+        <p style="margin-bottom: 30px; font-size: 16px; color: var(--text-light);">This is a real timeline based on what people actually experience. Everyone is different, but this is what typically happens:</p>
+
+        <div class="timeline-box">
+            <div class="timeline-item">
+                <h4>Week 1-2: Your Body Gets What It Needs</h4>
+                <p>You won't feel it yet. But your muscles are getting the signals they've been missing. Amino acid levels in your blood rise. Your muscles start to recognize the stimulus. Energy begins to stabilize.</p>
+            </div>
+            <div class="timeline-item">
+                <h4>Week 2-4: You Notice Something Different</h4>
+                <p>Your muscles start to feel firmer. Recovery gets noticeably faster. After activity, you're not sore for as long. Daily tasks feel easier. You have more energy in the afternoon. This is when most people say, "Wait, something is working."</p>
+            </div>
+            <div class="timeline-item">
+                <h4>Week 4-8: Real Changes</h4>
+                <p>Visible muscle tone improves. Your arms look different. Your legs feel stronger. Stairs become easier. Picking things up doesn't take effort anymore. Energy lasts all day. You feel like yourself again.</p>
+            </div>
+            <div class="timeline-item">
+                <h4>Beyond 8 Weeks: Life Gets Better</h4>
+                <p>Consistent strength gains. Better movement. Fewer aches. More independence. The longer you continue, the more your body remembers how to be strong. This is not a temporary boost this is your muscles learning to work again.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Guarantee Section -->
+<section class="section">
+    <div class="container">
+        <div class="guarantee">
+            <h3>Your Strength Back. Guaranteed.</h3>
+            <p>We know this works. We've seen it in thousands of people. So here's our commitment to you:</p>
+            <p style="margin-top: 20px;">Use this for 60 days. Take it as directed. If you don't feel stronger, more energized, and able to do more if you don't feel the difference in your daily life send it back. Full refund. No questions. No hassle.</p>
+            <p style="margin-top: 20px;">We win when you get your strength back. Period.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Why This Matters Section -->
+<section class="section">
+    <div class="container">
+        <h2>Why This Matters So Much</h2>
+        
+        <p>It's not about vanity. It's not about looking good. It's about staying in control of your own life.</p>
+
+        <p>When you lose muscle, you lose options. You can't do the things you want to do. You can't keep up with your grandkids. You need help opening things. You worry about falling. You lose independence.</p>
+
+        <p>But when you keep your strength, everything changes. You stay active. You stay independent. You stay yourself.</p>
+
+        <p style="margin-top: 30px; font-size: 17px; font-weight: 500; color: var(--text-dark);">
+            The science is clear. Your aging muscles need specific help. They need the right amino acids at the right levels. When you give your body that, it responds. Your muscles respond.
+        </p>
+
+        <p style="margin-top: 20px;">This is not a quick fix. This is not a magic pill. This is giving your body exactly what it needs to do what it's designed to do stay strong, stay functional, stay independent.</p>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="section" id="faq">
+    <div class="container">
+        <h2>Questions About How This Works</h2>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                How is this different from just eating more protein?
+                <span class="toggle-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Your digestive system takes 2-4 hours to break down whole protein. Your body has to work to extract the amino acids. With pre-digested amino acids, your muscles get the building blocks in 15 minutes. Nothing is wasted. Your body uses 99% of what you take. With regular protein, you use maybe 70%. The difference is huge, especially for aging muscles that don't absorb things as well.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                What if I don't exercise?
+                <span class="toggle-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Exercise speeds up results, but it's not required. Your muscles break down every day just from living going up stairs, carrying groceries, walking around. Amino acids help your body rebuild muscle even without formal exercise. You'll see benefits either way. Exercise just makes the results faster.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                Is it safe?
+                <span class="toggle-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                This is made in a certified facility in the USA that meets strict quality standards. It contains no artificial ingredients, no fillers, nothing fake. It's safe for most healthy adults. If you take medicine or have health conditions, talk to your doctor first. But for most people, this is as safe as the food you already eat.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                Can I take this with other vitamins?
+                <span class="toggle-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Generally yes. Amino acids work well alongside vitamins and minerals. If you take prescription medicine or lots of supplements, check with your doctor. But amino acids are generally compatible with most supplement routines.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                Does the form matter—powder or tablets?
+                <span class="toggle-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Both contain the same formula and work equally well. Powder absorbs slightly faster. Tablets are easier to carry when you travel. Choose whichever fits your life better. The results are the same either way.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                How long should I take this?
+                <span class="toggle-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                This is not a temporary fix. Your muscles need ongoing support as you age. Most people who see results keep taking it because they want to keep the strength and energy they gained. Think of it like brushing your teeth. t's something you keep doing to maintain the results.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                What if I have allergies or dietary limits?
+                <span class="toggle-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                This is vegan, gluten-free, dairy-free, and soy-free. It's free of major allergens. If you have a specific allergy, check the full ingredient list to be sure. Most people with dietary restrictions have no issues.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                When will I see results?
+                <span class="toggle-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Most people feel something different within 2-4 weeks—better energy, faster recovery, muscles feeling firmer. Visible strength and muscle tone changes typically show up between 4-8 weeks. Real life changes (stairs being easier, less fatigue) happen sooner for most people.
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Final CTA -->
+<section class="section" style="text-align: center; background: linear-gradient(135deg, rgba(33, 128, 141, 0.08) 0%, rgba(50, 184, 198, 0.04) 100%);">
+    <div class="container">
+        <h2 style="margin-bottom: 30px;">It's Time to Get Your Strength Back</h2>
+        <p style="font-size: 17px; color: var(--text-light); margin-bottom: 40px; line-height: 1.8;">
+            You've lost muscle. Your body developed anabolic resistance. That's not your fault. But you can fix it.
+        </p>
+        <p style="font-size: 17px; color: var(--text-dark); margin-bottom: 40px; line-height: 1.8; font weight: 500;">
+            Your muscles are waiting for the signal to work again. Give them what they need.
+        </p>
+        <button class="cta-button" style="font-size: 18px; padding: 18px 50px;" onclick="scrollToSection('benefits')">Learn More About Results</button>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div>
+            <h4>Product</h4>
+            <p><a href="#formula">How It Works</a></p>
+            <p><a href="#benefits">Benefits</a></p>
+            <p><a href="#faq">FAQ</a></p>
+        </div>
+        <div>
+            <h4>Science</h4>
+            <p><a href="#why">Why This Matters</a></p>
+            <p><a href="#formula">The Research</a></p>
+            <p>Advanced Bionutritionals brings science-backed amino acid formulas to help you stay strong.</p>
+        </div>
+        <div>
+            <h4>Contact</h4>
+            <p>Email: support@advancedbionutritionals.com</p>
+            <p>Phone: 1-800-AMINO-01</p>
+            <p>Monday-Friday, 9am-5pm EST</p>
+            <div class="social-icons">
+                <a href="#" title="Facebook">f</a>
+                <a href="#" title="Instagram">📷</a>
+                <a href="#" title="Twitter">𝕏</a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 Advanced Bionutritionals, LLC. All rights reserved.</p>
+        <p style="margin-top: 15px;">These statements have not been evaluated by the Food and Drug Administration. This product is not meant to treat, fix, or stop any illness.</p>
+    </div>
+</footer>
+
+<script>
+    function toggleFAQ(element) {
+        const answer = element.nextElementSibling;
+        const icon = element.querySelector('.toggle-icon');
+        
+        document.querySelectorAll('.faq-answer.active').forEach(item => {
+            if (item !== answer) {
+                item.classList.remove('active');
+                item.previousElementSibling.querySelector('.toggle-icon').textContent = '+';
+            }
+        });
+        
+        answer.classList.toggle('active');
+        icon.textContent = answer.classList.contains('active') ? '−' : '+';
+    }
+
+    function scrollToSection(sectionId) {
+        const element = document.getElementById(sectionId);
+        if (element) {
+            element.scrollIntoView({ behavior: 'smooth' });
+        }
+    }
+</script>
+
+</body>
+</html>
